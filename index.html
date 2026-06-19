@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Jose Luis</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Oswald:wght@700&display=swap');
+
+        html { scroll-behavior: smooth; }
+        body{margin:0;padding:0;font-family:'Montserrat',sans-serif;background:#05050a;color:#e0e0ff;line-height:1.6;}
+        .container{width:90%;max-width:1100px;margin:auto;padding-bottom:100px;}
+        nav{position:sticky;top:0;background:rgba(5,5,10,.95);padding:15px;text-align:center;border-bottom:1px solid #1a1a3a;z-index:1000;}
+        nav a{color:#aaa;text-decoration:none;margin:0 15px;font-weight:bold;}
+        nav a:hover{color:#00ffff;}
+        .hero{text-align:center;padding:80px 20px;background:linear-gradient(180deg,#101020 0%,#05050a 100%);border-bottom:3px solid #0066ff;box-shadow:0 0 20px rgba(0,102,255,.4);margin-bottom:50px;}
+        h1{font-family:'Oswald',sans-serif;font-size:3rem;color:#00ffff;text-transform:uppercase;letter-spacing:3px;text-shadow:0 0 10px #00ffff;margin:0;}
+        h2{font-family:'Oswald',sans-serif;color:#0066ff;font-size:2.2rem;text-transform:uppercase;border-left:5px solid #00ffff;padding-left:15px;margin-bottom:25px;}
+        .card{background:#000;border:1px solid #1a1a3a;border-radius:15px;padding:30px;margin:30px 0;box-shadow:0 0 15px rgba(0,255,255,.1);}
+        .bio-flex{display:flex;align-items:center;gap:30px;flex-wrap:wrap;}
+        .bio-text{flex:1;min-width:300px;}
+        .grid-deportes{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:25px;margin-top:20px;}
+        .sport-box{background:#111;border:1px solid #1a1a3a;border-radius:15px;overflow:hidden;transition:.3s;}
+        .sport-box:hover{border-color:#0066ff;transform:translateY(-5px);}
+        .sport-box img{width:100%;height:200px;object-fit:cover;display:block;}
+        .sport-info{padding:20px;text-align:center;}
+        .sport-info h3{color:#00ffff;font-family:'Oswald',sans-serif;margin:0 0 10px 0;}
+        .music-btn{display:flex;justify-content:space-between;align-items:center;background:#000;border:1px solid #1a1a3a;padding:15px 25px;border-radius:10px;text-decoration:none;color:white;font-weight:bold;margin-bottom:10px;transition:.2s;}
+        .music-btn:hover{border-color:#00ffff;background:rgba(0,255,255,.1);}
+        .highlight{color:#00ffff;font-weight:bold;}
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#inicio">INICIO</a>
+    <a href="#bio">BIOGRAFÍA</a>
+    <a href="#deportes">DEPORTES</a>
+    <a href="#series">SERIES Y ANIME</a>
+    <a href="#musica">MÚSICA</a>
+</nav>
+
+<div class="container">
+
+    <section class="hero" id="inicio">
+        <h1>Bienvenidos a mi página</h1>
+        <p style="margin-top:15px; color:#bbb;">
+            Espacio personal de Jose Luis: Fútbol, Boxeo y Música.
+        </p>
+    </section>
+
+    <section class="card" id="bio">
+        <div class="bio-flex">
+            <div class="bio-text">
+                <h2>Biografía</h2>
+                <p>
+                    Me llamo <span class="highlight">Jose Luis</span>,
+                    nací el 24 de septiembre de 2008 y tengo 17 años.
+                    Me gusta jugar <span class="highlight">Fútbol</span>
+                    y practicar <span class="highlight">Boxeo</span>.
+                </p>
+                <p>
+                    Mis colores favoritos son el
+                    <span class="highlight">azul</span>
+                    y el
+                    <span class="highlight">negro</span>.
+                </p>
+                <p>
+                    Mis cantantes favoritos son
+                    <span class="highlight">Jesús Ortiz Paz</span>
+                    y
+                    <span class="highlight">Tony Aguirre</span>.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <h2 id="deportes">Mis Deportes</h2>
+
+    <div class="grid-deportes">
+
+        <div class="sport-box">
+            <a href="https://s3.amazonaws.com/arc-wordpress-client-uploads/infobae-wp/wp-content/uploads/2018/12/20150435/Anillos-olimpicos-guantes-boxeo.jpg" target="_blank">
+                <img src="https://s3.amazonaws.com/arc-wordpress-client-uploads/infobae-wp/wp-content/uploads/2018/12/20150435/Anillos-olimpicos-guantes-boxeo.jpg" alt="Boxeo">
+            </a>
+            <div class="sport-info">
+                <h3>Boxeo</h3>
+                <p>Me ayuda a mejorar mi disciplina, fuerza y condición física.</p>
+            </div>
+        </div>
+
+        <div class="sport-box">
+            <a href="https://th.bing.com/th/id/R.086f1e2465b02d507a989c0f56848e73?rik=fgroh4nguezhrA&riu=http%3a%2f%2fimgmedia.libero.pe%2f1200x660%2flibero%2foriginal%2f2025%2f09%2f29%2f68db1e1e389ff6e5de02f9ff.jpg&ehk=rx6Rriuprq6Pv52G6I0csVxskYTVsFx2%2bpEjDU1eUAg%3d&risl=&pid=ImgRaw&r=0" target="_blank">
+                <img src="https://th.bing.com/th/id/R.086f1e2465b02d507a989c0f56848e73?rik=fgroh4nguezhrA&riu=http%3a%2f%2fimgmedia.libero.pe%2f1200x660%2flibero%2foriginal%2f2025%2f09%2f29%2f68db1e1e389ff6e5de02f9ff.jpg&ehk=rx6Rriuprq6Pv52G6I0csVxskYTVsFx2%2bpEjDU1eUAg%3d&risl=&pid=ImgRaw&r=0" alt="Fútbol">
+            </a>
+            <div class="sport-info">
+                <h3>Fútbol</h3>
+                <p>Mi deporte favorito para competir, divertirme y convivir.</p>
+            </div>
+        </div>
+
+        <div class="sport-box">
+            <a href="https://adncuba.com/sites/default/files/2022-09/Portada%20_3.jpg" target="_blank">
+                <img src="https://adncuba.com/sites/default/files/2022-09/Portada%20_3.jpg" alt="Voly">
+            </a>
+            <div class="sport-info">
+                <h3>Voly</h3>
+                <p>Un deporte que disfruto por su trabajo en equipo y agilidad.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <h2 id="series">Series y Anime</h2>
+
+    <div class="grid-deportes">
+        
+        <!-- Tarjeta 1: Rápidos y Furiosos -->
+        <div class="sport-box">
+            <a href="https://www.gamerfocus.co/wp-content/uploads/2020/04/top-ff.jpg" target="_blank">
+                <img src="https://www.gamerfocus.co/wp-content/uploads/2020/04/top-ff.jpg" alt="Rápidos y Furiosos">
+            </a>
+            <div class="sport-info">
+                <h3>Rápidos y Furiosos</h3>
+                <p>Una saga de acción y autos que me gusta mucho.</p>
+            </div>
+        </div>
+
+        <!-- Tarjeta 2: Dragon Ball -->
+        <div class="sport-box">
+            <a href="https://th.bing.com/th/id/R.417fae65099a1acd0b106f598e8496bf?rik=GatqrHIFQPrLbg&pid=ImgRaw&r=0" target="_blank">
+                <img src="https://th.bing.com/th/id/R.417fae65099a1acd0b106f598e8496bf?rik=GatqrHIFQPrLbg&pid=ImgRaw&r=0" alt="Dragon Ball">
+            </a>
+            <div class="sport-info">
+                <h3>Dragon Ball</h3>
+                <p>Uno de mis animes favoritos por sus peleas y personajes.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Sección de Música para cerrar los enlaces del menú -->
+    <h2 id="musica">Mi Música</h2>
+    <div class="card">
+        <a href="https://www.youtube.com/results?search_query=jesus+ortiz+paz" target="_blank" class="music-btn">
+            <span>Jesús Ortiz Paz</span>
+            <span style="color:#00ffff;">▶ Escuchar</span>
+        </a>
+        <a href="https://www.youtube.com/results?search_query=tony+aguirre" target="_blank" class="music-btn">
+            <span>Tony Aguirre</span>
+            <span style="color:#00ffff;">▶ Escuchar</span>
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>
